@@ -20,7 +20,7 @@ This is easy to run script which can send multiple emails and create multiple fo
 
 5. Open **message.text** and add plain text there 
 
-6. Run the script by typing $python main.py
+6. Run the script by typing **$python main.py**
 
 
 
