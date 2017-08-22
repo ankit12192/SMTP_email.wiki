@@ -5,6 +5,7 @@ This is easy to run script which can send multiple emails and create multiple fo
 
 **Prerequisite to run the script**
 Make sure **Allow less secure App** is on for the email which you configure 
+![Less Secure app](https://github.com/ankit12192/SMTP_email/blob/master/Screen%20Shot%202017-08-22%20at%201.34.27%20PM.png)
 
 [Click here](https://myaccount.google.com/u/2/security?pli=1) to open your account settings if you are already logged in
 
