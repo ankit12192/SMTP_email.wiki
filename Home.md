@@ -3,10 +3,10 @@
 This is easy to run script which can send multiple emails and create multiple folders, I have used system libraries so no need to install any additional library 
 
 
-**Prerequisite to run the script **
-Make sure **Allow less secure** App is on for the email which you configure 
+**Prerequisite to run the script**
+Make sure **Allow less secure App** is on for the email which you configure 
 
-[Click here](https://myaccount.google.com/u/2/security?pli=1)to open your account settings if you are already logged in
+[Click here](https://myaccount.google.com/u/2/security?pli=1) to open your account settings if you are already logged in
 
 ## Steps to run this script 
 
