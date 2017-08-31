@@ -21,12 +21,9 @@ Make sure **Allow less secure App** is on for the email which you configure
 
 `email_functions.password="Your password here "`
 
-`TO = "Receiver Id here"`
-
-`count = 2`
-
 5. Open **message.text** and add plain text there 
 
-6. Run the script by typing **$python main.py**
+6. Run the script by typing **$python main.py 2(total emails) ank9222@gmail.com(revivers id)
+**
 
 
